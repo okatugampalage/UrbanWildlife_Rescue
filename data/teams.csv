@@ -1,0 +1,7 @@
+teamId,members,categories,skills,equipment,status,maxIncidents
+T01,Nimal Perera;Kasun Silva,BIRD;MAMMAL,BIRD_HANDLING;MAMMAL_HANDLING;FIRST_AID,animal carrier;first aid kit;gloves,AVAILABLE,2
+T02,Ayesha Fernando;Ruwan Jayasuriya;Dilani Weerasinghe,BIRD;MAMMAL;REPTILE,CLIMBING;BIRD_HANDLING;MAMMAL_HANDLING;REPTILE_HANDLING;TRAPPED_RESCUE;FIRST_AID,climbing equipment;ladder;animal carrier;net,AVAILABLE,2
+T03,Sachini Rodrigo;Tharindu Gunawardena,REPTILE,REPTILE_HANDLING;FIRST_AID;TRAPPED_RESCUE,snake tongs;animal carrier;gloves,AVAILABLE,1
+T04,Mahesh Kumar;Priya Nadarajah,MAMMAL,MAMMAL_HANDLING;TRAPPED_RESCUE;FIRST_AID;WATER_RESCUE,animal carrier;net;gloves;rescue boat,AVAILABLE,2
+T05,Hasini Abeywickrama;Chamod Senanayake,BIRD;REPTILE,BIRD_HANDLING;REPTILE_HANDLING;FIRST_AID,animal carrier;first aid kit,UNAVAILABLE,1
+T06,Lakmal Dissanayake;Ishara Bandara,BIRD;MAMMAL;REPTILE,MAMMAL_HANDLING;BIRD_HANDLING;REPTILE_HANDLING;TRAPPED_RESCUE;FIRST_AID,animal carrier;net;gloves,AVAILABLE,3
