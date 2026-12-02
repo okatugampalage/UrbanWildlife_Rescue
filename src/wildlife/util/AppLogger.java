@@ -7,6 +7,7 @@ import java.util.logging.FileHandler;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import java.util.logging.SimpleFormatter;
+
 /**
  * Configures java.util.logging once so that every class writes to
  * {@code logs/rescue-system.log}. If the file cannot be opened the logs fall
@@ -18,6 +19,7 @@ public final class AppLogger {
 
     private AppLogger() {
     }
+
     /**
      * @param type the class that wants a logger
      * @return a logger that belongs to the application's logger hierarchy
