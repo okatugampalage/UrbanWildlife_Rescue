@@ -136,6 +136,11 @@ public class IncidentManager {
                     + team.getWorkload() + "/" + team.getMaxIncidents()
                     + "). Complete an active incident first.");
         }
+        if (!available && team.getWorkload() > 0) {
+            throw new TeamUnavailableException("Team " + team.getTeamId()
+                    + " cannot be marked Unavailable while it has "
+                    + team.getWorkload() + " active incident(s). Complete them first.");
+        }
         team.setUnavailable(!available);
         LOG.info("Team " + team.getTeamId() + (available ? " returned to duty" : " marked unavailable"));
     }
