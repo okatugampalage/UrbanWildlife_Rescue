@@ -125,11 +125,19 @@ public class IncidentManager {
     /**
      * Switches a team on or off duty.
      *
-     * @throws RecordNotFoundException if the team does not exist
+     * @throws RecordNotFoundException  if the team does not exist
+     * @throws TeamUnavailableException if trying to mark a full team available
      */
-    public void setTeamAvailability(String teamId, boolean available) throws RecordNotFoundException {
-        getTeam(teamId).setUnavailable(!available);
-        LOG.info("Team " + teamId + (available ? " returned to duty" : " marked unavailable"));
+    public void setTeamAvailability(String teamId, boolean available) throws WildlifeException {
+        RescueTeam team = getTeam(teamId);
+        if (available && team.getWorkload() >= team.getMaxIncidents()) {
+            throw new TeamUnavailableException("Team " + team.getTeamId()
+                    + " cannot be set to Available while at full capacity ("
+                    + team.getWorkload() + "/" + team.getMaxIncidents()
+                    + "). Complete an active incident first.");
+        }
+        team.setUnavailable(!available);
+        LOG.info("Team " + team.getTeamId() + (available ? " returned to duty" : " marked unavailable"));
     }
 
     /**
