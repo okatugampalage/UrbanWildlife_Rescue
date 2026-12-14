@@ -45,7 +45,7 @@ public class IncidentManager {
     private final TeamMatcher teamMatcher = new TeamMatcher();
     private final ReportGenerator reportGenerator = new ReportGenerator();
 
-    // ------------------------------------------------------------------ reporting
+    // Incident reporting
     /**
      * Validates a report, creates an incident with a unique ID, calculates its
      * priority and stores it. The incident starts in Pending Assignment.
@@ -104,7 +104,7 @@ public class IncidentManager {
         return priorityCalculator.explain(incident);
     }
 
-    // ------------------------------------------------------------------ teams
+    // Team management
     /**
      * Registers a rescue team.
      *
@@ -157,7 +157,7 @@ public class IncidentManager {
         return warnings;
     }
 
-    // ------------------------------------------------------------------ matching and assignment
+    // Team matching and assignment
 
     /**
      * Finds suitable teams for an incident, best match first.
@@ -273,7 +273,7 @@ public class IncidentManager {
         LOG.info("Status of " + incident.getIncidentId() + " changed to " + next.getLabel());
     }
 
-    // ------------------------------------------------------------------ queries
+    // Query methods
 
     /**
      * @throws RecordNotFoundException if no incident has the ID

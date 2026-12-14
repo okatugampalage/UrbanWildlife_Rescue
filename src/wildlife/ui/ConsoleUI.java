@@ -141,7 +141,7 @@ public class ConsoleUI {
         return true;
     }
 
-    // ------------------------------------------------------------------ actions
+    // Menu actions
 
     private void reportIncident() throws WildlifeException {
         out.println("\n--- Report a new incident ---");
@@ -313,7 +313,7 @@ public class ConsoleUI {
         }
     }
 
-    // ------------------------------------------------------------------ helpers
+    // Helper methods
 
     private void showMatches(RescueIncident incident) {
         List<TeamMatch> matches = manager.findTeamsFor(incident);

@@ -12,7 +12,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import wildlife.model.RescueIncident;
 /**
  * Demonstrates concurrent processing with a fixed thread pool. It supports the
- * three concurrent activities of the brief: processing several incoming
+ * three main concurrent tasks: processing several incoming
  * reports, calculating priorities, and searching for teams for several pending
  * incidents. All shared state lives in the thread-safe {@link IncidentManager}.
  */

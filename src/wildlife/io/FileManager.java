@@ -58,7 +58,7 @@ public class FileManager {
     private static final int TEAM_COLUMNS = 7;
     private static final Logger LOG = AppLogger.get(FileManager.class);
 
-    // ------------------------------------------------------------------ loading
+    // Loading CSV data
 
     /**
      * Loads rescue teams from a CSV file.
@@ -228,7 +228,7 @@ public class FileManager {
         return result;
     }
 
-    // ------------------------------------------------------------------ saving
+    // Saving CSV and report files
 
     /**
      * Saves all incidents (new reports, assignments and status changes).

@@ -13,7 +13,7 @@ import wildlife.service.ReportRequest;
 import wildlife.service.TeamMatch;
 
 /**
- * Runs the concurrency demonstration required by the brief:
+ * Runs the concurrency demonstration:
  * (1) processing multiple incoming reports, (2) calculating priorities
  * concurrently and (3) searching for teams for multiple pending incidents,
  * followed by assigning the best teams in priority order.
