@@ -90,7 +90,6 @@ public class ConsoleUI {
                 running = false;
             }
         }
-        persist();
         out.println("Goodbye.");
     }
 

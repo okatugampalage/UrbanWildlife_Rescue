@@ -191,8 +191,11 @@ public class FileManager {
             throw new InvalidPriorityException("Priority score '" + f.get(8).trim() + "' is not a number.", e);
         }
         PriorityLevel level = PriorityLevel.parse(f.get(9));
-        if (score < 0 || score > 100 || PriorityCalculator.classify(score) != level) {
-            throw new InvalidPriorityException("Priority score " + score + " does not match level " + level + ".");
+        Animal animal = Animal.create(category, condition, count);
+        int expectedScore = new PriorityCalculator().calculateScore(animal, danger, f.get(3));
+        if (score < 0 || score > 100 || PriorityCalculator.classify(score) != level || score != expectedScore) {
+            throw new InvalidPriorityException("Priority score " + score + " does not match calculated score "
+                    + expectedScore + " or level " + level + ".");
         }
 
         IncidentStatus status;
