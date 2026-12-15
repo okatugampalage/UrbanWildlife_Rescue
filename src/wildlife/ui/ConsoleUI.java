@@ -91,7 +91,7 @@ public class ConsoleUI {
             }
         }
         persist();
-        out.println("Data saved. Goodbye.");
+        out.println("Goodbye.");
     }
 
     private void printMenu() {
@@ -107,7 +107,7 @@ public class ConsoleUI {
         out.println(" 9. Generate rescue report");
         out.println("10. Run concurrency demonstration");
         out.println("11. Set a team available / unavailable");
-        out.println(" 0. Save and exit");
+        out.println(" 0. Exit");
     }
 
     /** @return false when the user chose to exit */
