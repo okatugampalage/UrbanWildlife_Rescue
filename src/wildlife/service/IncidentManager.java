@@ -128,7 +128,7 @@ public class IncidentManager {
      * @throws RecordNotFoundException  if the team does not exist
      * @throws TeamUnavailableException if trying to mark a full team available
      */
-    public void setTeamAvailability(String teamId, boolean available) throws WildlifeException {
+    public synchronized void setTeamAvailability(String teamId, boolean available) throws WildlifeException {
         RescueTeam team = getTeam(teamId);
         if (available && team.getWorkload() >= team.getMaxIncidents()) {
             throw new TeamUnavailableException("Team " + team.getTeamId()

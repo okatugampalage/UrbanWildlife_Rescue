@@ -86,7 +86,7 @@ public class ConsoleUI {
                         text -> InputParser.parseIntInRange(text, 0, 11, "Menu choice"));
                 running = handle(choice);
             } catch (NoSuchElementException e) {
-                out.println("\nInput closed - saving and exiting.");
+                out.println("\nInput closed - exiting.");
                 running = false;
             }
         }
